@@ -2,6 +2,7 @@
 
 - [JAX](https://docs.jax.dev/en/latest/)
 - [ChatGPT](https://chatgpt.com/)
+- [Gemini](https://gemini.google.com)
 - [eiposgrados](https://eiposgrados.com/blog-python/jax-machine-learning/#:~:text=JAX%20es%20una%20nueva%20biblioteca,flexible%20y%20f%C3%A1cil%20de%20aprender.)
 - [medium](https://medium.com/@harshavardhangv/jax-vs-numpy-key-differences-and-benefits-72e442bbf67f)
 - [cifar10](https://www.cs.toronto.edu/~kriz/cifar.html)
