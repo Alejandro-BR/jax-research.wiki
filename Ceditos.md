@@ -1,4 +1,4 @@
-# 👤 Créditos
+# Créditos
 
 **Autor:** [Alejandro Barrionuevo Rosado](https://github.com/Alejandro-BR)
 
@@ -6,7 +6,7 @@ Máster de FP en Inteligencia Artifical y Big Data - CPIFP Alan Turing
 
 <img src="https://github.com/Alejandro-BR/jax-research/blob/main/img/alan_turing.png?raw=true" width="150"/>
 
-## 📄 Licencia
+## Licencia
 
 MIT License
 
