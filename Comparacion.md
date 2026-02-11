@@ -40,7 +40,7 @@ Aunque, como expliqué anteriormente, esto no refleja la realidad completa, porq
 
 ![vs_models](https://github.com/Alejandro-BR/jax-research/blob/main/img/vs_models.png?raw=true)
 
-Podemos observar que TensorFlow con Keras y PyTorch están bastante igualados, mientras que JAX queda un poco por detrás, sin alcanzar una precisión muy alta.
+Podemos observar que TensorFlow con Keras y PyTorch están bastante igualados, mientras que JAX queda un poco por detrás.
 
 * **Keras / TensorFlow** obtuvo la mayor precisión en test, mostrando un desempeño sólido en CIFAR-10.
 * **PyTorch** fue competitivo, con precisión ligeramente inferior a TensorFlow.
@@ -49,6 +49,8 @@ Podemos observar que TensorFlow con Keras y PyTorch están bastante igualados, m
 # Conclusión
 
 La comparación muestra que, aunque JAX es flexible y potente, lograr un rendimiento similar al de frameworks con APIs de alto nivel como Keras o PyTorch requiere más ajuste y cuidado en la implementación.
+
+Aunque en su estado actual, los tres frameworks no alcanzaron una precisión realmente alta.
 
 En general, la elección del framework dependerá del objetivo del proyecto, el tipo de modelo y la preferencia por claridad, flexibilidad o velocidad de ejecución.
 
