@@ -11,3 +11,4 @@
 - [ai-machine-learning](https://cloud.google.com/blog/products/ai-machine-learning/guide-to-jax-for-pytorch-developers?utm_source=resumen_tech&utm_medium=email&utm_campaign=newsletter)
 - [using-jax-to-accelerate-our-research](https://deepmind.google/blog/using-jax-to-accelerate-our-research)
 - [wikipedia](https://en.wikipedia.org/wiki/JAX_%28software%29)
+- [jax-ai-stack](https://docs.cloud.google.com/tpu/docs/jax-ai-stack?hl=es)

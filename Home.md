@@ -10,9 +10,6 @@ Repositorio dedicado a la investigación y experimentación con JAX, una librer�
 
 JAX es una biblioteca de Python diseñada para computación numérica de alto rendimiento, especialmente para la investigación en aprendizaje automático. Fue desarrollada por Google, con contribuciones de NVIDIA y otros colaboradores de la comunidad. Está hecha para que sea muy similar a NumPy y a Python base, pero con una gran capacidad para utilizar GPUs y TPUs y así aumentar la velocidad de procesamiento.
 
-<!-- <img src="https://github.com/Alejandro-BR/jax-research/blob/main/img/Google.png?raw=true" width="100"/>
-<img src="https://github.com/Alejandro-BR/jax-research/blob/main/img/nvidia.png?raw=true" width="100"/> -->
-
 ## Principales características de JAX
 
 - API similar a NumPy: `jax.numpy`

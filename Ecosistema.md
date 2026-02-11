@@ -1,6 +1,6 @@
 # Ecosistema
 
-JAX tiene un alcance limitado y se centra en operaciones eficientes de matrices y transformaciones de programas. JAX es un ecosistema en evolución de herramientas de aprendizaje automático y computación numérica; lo siguiente es solo una pequeña muestra de lo que existe:
+JAX tiene un alcance limitado y se centra en operaciones eficientes de matrices y transformaciones de programas. JAX es un ecosistema en evolución de herramientas de aprendizaje automático y computación numérica, lo siguiente es solo una pequeña muestra de lo que existe:
 
 - **Flax** – Librería para construir redes neuronales de manera modular y flexible.
 - **Haiku** – Otra librería de alto nivel para redes neuronales en JAX.
